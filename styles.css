@@ -1,3 +1,291 @@
-.cat {
-    background-color: rgb(220, 205, 187);
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#1a1a1a;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#fff;
+    border-bottom:1px solid #eee;
+}
+
+.logo img{
+    height:38px;
+}
+
+.banana{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.dog{
+    text-decoration:none;
+    color:#4a4a4a;
+    font-size:14px;
+    font-weight:500;
+}
+
+.cat{
+    background:#618963;
+    color:#fff;
+    border:none;
+    padding:10px 22px;
+    border-radius:6px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.banner{
+    height:550px;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+      url("hero-bg.png") center/cover no-repeat;
+      
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+}
+
+.badge{
+    background:rgba(255,255,255,.2);
+    border:1px solid rgba(255,255,255,.3);
+    padding:6px 16px;
+    border-radius:20px;
+    font-size:12px;
+    display:inline-block;
+}
+
+.banner h1{
+    font-size:52px;
+    font-weight:800;
+    margin:25px 0;
+    line-height:1.2;
+}
+
+.text-green{
+    color:#57b85c;
+}
+
+.banner p{
+    font-size:17px;
+    opacity:.9;
+    margin-bottom:40px;
+}
+
+.banner-btns{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+.btn-primary{
+    background:#618963;
+    color:#fff;
+    border:none;
+    padding:14px 28px;
+    border-radius:5px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.btn-outline{
+    background:#111;
+    color:#fff;
+    border:1px solid #444;
+    padding:14px 28px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.notes-section{
+    padding:90px 8%;
+    text-align:center;
+}
+
+.section-header h2{
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.section-header p{
+    color:#666;
+    margin-bottom:60px;
+}
+
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.card{
+    padding:40px 20px;
+    border:1px solid #f0f0f0;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.card:hover{
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transform:translateY(-5px);
+}
+
+.icon-box{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto 20px;
+}
+
+.red-bg{
+    background:#fdf2f2;
+}
+
+.icon-box img{
+    width:22px;
+}
+
+.card h3{
+    font-size:19px;
+    margin-bottom:12px;
+}
+
+.card p{
+    font-size:14px;
+    color:#777;
+    line-height:1.5;
+}
+
+.second-brain{
+    padding:90px 8%;
+}
+
+.brain-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    gap:70px;
+}
+
+.brain-image img{
+    max-width:480px;
+    width:100%;
+}
+
+.solution-label{
+    color:#618963;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.brain-content h2{
+    font-size:38px;
+    margin:15px 0;
+    line-height:1.2;
+}
+
+.check-list{
+    list-style:none;
+    margin-top:30px;
+}
+
+.check-list li{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:15px;
+    font-size:15px;
+    color:#444;
+}
+
+
+.access{
+    padding:60px 8%;
+}
+
+.cta-card{
+    background:#f8f9f8;
+    padding:70px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.btn-green-cta{
+    background:#618963;
+    color:#fff;
+    border:none;
+    padding:15px 35px;
+    border-radius:6px;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    margin:30px 0;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.small-text{
+    font-size:12px;
+    color:#888;
+}
+
+footer{
+    background:#051120;
+    color:#fff;
+    padding:70px 8% 30px;
+}
+ 
+.footer top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer-logo img{
+    height:40px;
+}
+
+.social links p{
+    font-size:14px;
+    color:#ccc;
+    margin-bottom:12px;
+}
+
+.icons i{
+    margin-left:18px;
+    font-size:22px;
+    cursor:pointer;
+}
+
+.footer-line{
+    border:1px solid #1a2a3a;
+    margin:40px 0 20px;
+}
+
+.copy-text{
+    text-align:center;
+    font-size:12px;
+    color:#777;
 }
